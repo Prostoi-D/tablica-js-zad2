@@ -1,0 +1,48 @@
+
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tablica gier FromSoftware</title>
+</head>
+<body>
+
+<h2>Operacje na tablicy</h2>
+
+<button onclick="dodajKoniec()">push() </button>
+<button onclick="dodajPoczatek()">unshift()</button>
+<button onclick="usunKoniec()">pop()</button>
+<button onclick="usunPoczatek()">shift()</button>
+
+<h3>Aktualna tablica:</h3>
+<p id="wynik"></p>
+
+<script>
+
+
+let gry = ["Dark Souls", "Bloodborne", "Sekiro"];
+function wyswietl() {
+    document.getElementById("wynik").innerHTML = gry.join("<br>");
+}
+function dodajKoniec() {
+    gry.push("Elden Ring");
+    wyswietl();
+}
+function dodajPoczatek() {
+    gry.unshift("Demon's Souls");
+    wyswietl();
+}
+function usunKoniec() {
+    gry.pop();
+    wyswietl();
+}
+function usunPoczatek() {
+    gry.shift();
+    wyswietl();
+}
+
+wyswietl();
+
+</script>
+
+</body>
+</html>
